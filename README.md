@@ -43,6 +43,7 @@ São nove elementos. Cada um liga e desliga sozinho, e todos seguem o mesmo tema
 | Redes sociais       | "Siga-nos" com o @ de cada rede, uma por vez ou em sequência                            |
 | Comentários         | Um comentário digitado na hora, com o nome de quem escreveu                             |
 | Contagem regressiva | O tempo que falta para o culto começar                                                  |
+| Sorteio             | Sorteador de nomes de uma lista ou de números de um intervalo, num cartão grande        |
 | Logo                | O logo da igreja fixo num canto                                                         |
 
 ![Church Lower Thirds no ar: nome do pregador, selo com "ao vivo" e hora, QR Code de dízimos e ofertas e barra de avisos](docs/media/elementos.jpg)
@@ -132,6 +133,7 @@ Durante o culto, o operador só usa o painel, sem sair do OBS.
 - **Tempo na tela.** Um tempo global tira nomes, redes e comentários sozinhos, e o alfinete fixa o que deve ficar.
 - **Roteiro do culto.** Põe em ordem o que vai ao ar e avança com um clique em "Próximo". Quem não usa pode esconder a aba.
 - **Perfil.** Troca tudo de uma vez, por exemplo do culto de domingo para o encontro de mulheres.
+- **Sorteio.** Sorteia nomes de uma lista ou números de um intervalo, todos de uma vez ou um de cada vez. Vem desativado: ligue "Sorteio" nas configurações para a aba aparecer no painel.
 - **Em outro computador ou no celular.** Com "Permitir o painel na rede" ligado (Configurações › OBS e atalhos), o painel abre em qualquer aparelho da mesma rede, com código de acesso, QR Code e senha opcional. Só o painel fica disponível; não funciona pela internet.
 
 ![Painel do Church Lower Thirds ao lado da saída no OBS: um clique no nome e nas chaves faz cada elemento entrar e sair da tela](docs/media/painel-dock-obs.gif)
