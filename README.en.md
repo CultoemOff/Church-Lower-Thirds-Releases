@@ -28,6 +28,7 @@ Nine elements. Each one is switched on and off by itself, and all of them follow
 | Social             | "Follow us" with each network's handle, one at a time or in sequence                     |
 | Comments           | A comment typed live, with the name of who wrote it                                      |
 | Countdown          | The time left until the service starts                                                   |
+| Raffle             | Draws names from a list or numbers from a range, on a large card                         |
 | Logo               | The church logo fixed in a corner                                                        |
 
 ![Church Lower Thirds on air: the preacher's name, the badge with "live" and the time, the giving QR code and the ticker](docs/media/elementos.jpg)
@@ -100,6 +101,7 @@ During the service the operator only uses the panel, without leaving OBS.
 - **Time on screen.** A global time takes names, social networks and comments off by themselves, and the pin keeps what should stay.
 - **Order of service.** Puts what goes on air in order and moves on with one click on "Next". Those who do not use it can hide the tab.
 - **Profile.** Changes everything at once, for example from the Sunday service to the women's meeting.
+- **Raffle.** Draws names from a list or numbers from a range, all at once or one at a time. It comes switched off: turn "Raffle" on in the settings and its tab appears in the panel.
 - **On another computer or a phone.** With "Allow the panel on the network" turned on (Settings › OBS and shortcuts), the panel opens on any device of the same network, with an access code, a QR code and an optional password. Only the panel is available; it does not work over the internet.
 
 ![The Church Lower Thirds panel next to the OBS output: one click on the name and on the switches brings each element on and off screen](docs/media/painel-dock-obs.gif)
